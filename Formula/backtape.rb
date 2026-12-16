@@ -1,28 +1,28 @@
 class Backtape < Formula
   desc "Small compiled language that can be decompiled back into itself"
   homepage "https://github.com/BackTape-Language/backtape"
-  version "1.6.0"
+  version "1.7.0"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/BackTape-Language/backtape/releases/download/v1.6.0/bt-macos-arm64.tar.gz"
-      sha256 "87db692fbdded0cf3fd6779e270305d6bddbfabe297de441fcd57cacbec5abf5"
+      url "https://github.com/BackTape-Language/backtape/releases/download/v1.7.0/bt-macos-arm64.tar.gz"
+      sha256 "5919b832700b3c6a954e5115679f033a92abbef963b44c972b0c57cbb0b8cd48"
     end
     on_intel do
-      url "https://github.com/BackTape-Language/backtape/releases/download/v1.6.0/bt-macos-x64.tar.gz"
-      sha256 "d819f868b0e27ea274e0957a017b650192bd49410160a5938f476e596c048e1a"
+      url "https://github.com/BackTape-Language/backtape/releases/download/v1.7.0/bt-macos-x64.tar.gz"
+      sha256 "d7433984215e8923d75af0952c1819830909cca66e27823115c16a255512d50a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BackTape-Language/backtape/releases/download/v1.6.0/bt-linux-arm64.tar.gz"
-      sha256 "1b0eb3816a21183c6db0d2399653ff5c21c7728cf10e5746dad3c27cb3f91b2e"
+      url "https://github.com/BackTape-Language/backtape/releases/download/v1.7.0/bt-linux-arm64.tar.gz"
+      sha256 "4e5e65dba5bd563c5c71ba5b77b9f8fec108841ff8d04258c52342e9176583e3"
     end
     on_intel do
-      url "https://github.com/BackTape-Language/backtape/releases/download/v1.6.0/bt-linux-x64.tar.gz"
-      sha256 "3fa5925db1f85458dd7520be8d6f3ab4bc231756666ea419dafab39dcadf5ab8"
+      url "https://github.com/BackTape-Language/backtape/releases/download/v1.7.0/bt-linux-x64.tar.gz"
+      sha256 "19df0cd0f59c069ccf4fd06772a7d34e32d3ba127b08d6bdbb0532cda899a73e"
     end
   end
 
